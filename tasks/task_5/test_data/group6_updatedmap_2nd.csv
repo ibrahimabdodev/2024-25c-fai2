@@ -1,0 +1,336 @@
+Start Time,End Time,Sentence,Corrected Sentence,Translation,Emotion,Intensity
+"00:00:04,000","00:00:06,000",ده The Blind Date Show,ده The Blind Date Show,ده The Blind Date Show,neutral,neutral
+"00:00:06,000","00:00:08,000",ودول اتنين مايعرفوش بعض,ودول اتنين مايعرفوش بعض,And two people who do not know each other,neutral,neutral
+"00:00:16,000","00:00:17,000",كل واحد فيهم مش شايف التاني,كل واحد فيهم مش شايف التاني,Every one of them does not see the other,neutral,neutral
+"00:00:17,000","00:00:19,000",وبينهم الحيطة دي,وبينهم الحيطة دي,And between them this caution,neutral,neutral
+"00:00:22,000","00:00:25,000",كل راونز بينزل لهم موضوع لازم يتكلموا فيه,كل راونز بينزل لهم موضوع لازم يتكلموا فيه,Every round a topic is brought to them that they must talk about,neutral,neutral
+"00:00:25,000","00:00:27,000",المواضيع ديها علاقة بالجواز,المواضيع ديها علاقة بالجواز,Topics have a relationship with the passport,neutral,neutral
+"00:00:27,000","00:00:28,000",لبس,لبس,clothes,neutral,neutral
+"00:00:28,000","00:00:28,000",فلوس,فلوس,money,neutral,neutral
+"00:00:28,000","00:00:29,000",شغل,شغل,Job,neutral,neutral
+"00:00:29,000","00:00:30,000",وحاجات تانية كتير,وحاجات تانية كتير,And many other things,neutral,neutral
+"00:00:30,000","00:00:31,000",بعد كل راوند,بعد كل راوند,Then the whole,neutral,neutral
+"00:00:31,000","00:00:33,000",كل واحد بيدي التاني ريتينغ,كل واحد بيدي التاني ريتينغ,Every one gives the other a rating,neutral,neutral
+"00:00:41,000","00:00:44,000",كتير من تاني,كتير من تاني,A lot of them,neutral,neutral
+"00:00:59,000","00:00:59,000",هاي,هاي,Hi,neutral,neutral
+"00:00:59,000","00:01:00,000",هاي,هاي,HI,neutral,neutral
+"00:01:03,000","00:01:04,000",تمام إزايك أنت؟,تمام إزايك أنت؟,"Okay, how are you?",neutral,neutral
+"00:01:04,000","00:01:05,000",الأخبار,الأخبار,News,neutral,neutral
+"00:01:07,000","00:01:09,000",أنت مش مصري,أنت مش مصري,You are not Egyptian,neutral,neutral
+"00:01:09,000","00:01:10,000",أنا مش مصري,أنا مش مصري,I am not an Egyptian,neutral,neutral
+"00:01:15,000","00:01:16,000",يبقى لبنان,يبقى لبنان,Lebanon remains,neutral,neutral
+"00:01:16,000","00:01:17,000",أجل,أجل,Okay,neutral,neutral
+"00:01:18,000","00:01:19,000",لا,لا,no,neutral,neutral
+"00:01:21,000","00:01:22,000",عذراء,عذراء,Star sign,neutral,neutral
+"00:01:22,000","00:01:23,000",عذراء,عذراء,Star sign,neutral,neutral
+"00:01:23,000","00:01:24,000",العذراء,العذراء,Star sign,neutral,neutral
+"00:01:24,000","00:01:25,000",الأسد,الأسد,Lion,neutral,neutral
+"00:01:29,000","00:01:30,000",لماحة,لماحة,clever,neutral,neutral
+"00:01:32,000","00:01:33,000",الأسد,الأسد,Lion,neutral,neutral
+"00:01:33,000","00:01:35,000",أنت كمان مش بتركز من أولها؟,أنت كمان مش بتركز من أولها؟,You also do not focus from the beginning?,anger,mild
+"00:01:35,000","00:01:36,000",آه بتخوفي شوي الأسد,آه بتخوفي شوي الأسد,Oh my fear of the lion,fear,moderate
+"00:01:40,000","00:01:41,000",لا بعيد شوي,لا بعيد شوي,Not far away,neutral,neutral
+"00:01:42,000","00:01:43,000",يعني ممكن,يعني ممكن,It means possible,neutral,neutral
+"00:01:44,000","00:01:45,000",من الأردن نعم,من الأردن نعم,From Jordan yes,neutral,neutral
+"00:01:46,000","00:01:47,000",لا ما أعرفش,لا ما أعرفش,"No, I don't know",neutral,neutral
+"00:01:49,000","00:01:50,000",لا خالص,لا خالص,Not,neutral,neutral
+"00:01:51,000","00:01:52,000",لا,لا,no,neutral,neutral
+"00:01:52,000","00:01:53,000",والله هي مشكلة صراحة,والله هي مشكلة صراحة,"By God, it is a frank problem",sadness,moderate
+"00:01:53,000","00:01:54,000",آخري حدود مصر,آخري حدود مصر,Last Sound Egypt,neutral,neutral
+"00:01:56,000","00:01:57,000",22 وأنت؟,22 وأنت؟,22 and you?,neutral,neutral
+"00:01:57,000","00:01:58,000",آه والله صغيرة,آه والله صغيرة,"Oh, God is small",surprise,mild
+"00:01:58,000","00:01:59,000",أنا 27,أنا 27,I am 27,neutral,neutral
+"00:01:59,000","00:02:01,000",مش فرق مش كبير يعني,مش فرق مش كبير يعني,No difference no big difference,neutral,neutral
+"00:02:01,000","00:02:03,000",حسب الكلام هلأ بيبين معنا,حسب الكلام هلأ بيبين معنا,"According to the speech, I will show us with us",neutral,neutral
+"00:02:03,000","00:02:04,000",أوكي نشوف,أوكي نشوف,"OK, we see",neutral,neutral
+"00:02:05,000","00:02:07,000",أنا في كلية حقوق,أنا في كلية حقوق,I am in the College of Law,neutral,neutral
+"00:02:07,000","00:02:08,000",حقوق وحامية وهيك؟,حقوق وحامية وهيك؟,Rights and protector,neutral,neutral
+"00:02:15,000","00:02:16,000",لا لا أبداً,لا لا أبداً,"No, never",neutral,neutral
+"00:02:16,000","00:02:17,000",أبداً,أبداً,never,neutral,neutral
+"00:02:27,000","00:02:29,000",بس أسماء أجنبية بقى اللي هو,بس أسماء أجنبية بقى اللي هو,Stop foreign names,neutral,neutral
+"00:02:29,000","00:02:31,000",أنا بحب الأسماء العربية أكتر صراحة,أنا بحب الأسماء العربية أكتر صراحة,I love Arabic names more frankly,neutral,neutral
+"00:02:31,000","00:02:33,000",طيب خلاص أنت اختار وأنا اختار,طيب خلاص أنت اختار وأنا اختار,"Ok, salvation, you choose and I choose",neutral,neutral
+"00:02:35,000","00:02:37,000",إنه كانوا يسموني سارة,إنه كانوا يسموني سارة,They called me Sarah,neutral,neutral
+"00:02:37,000","00:02:38,000",كانوا يسموني اسم أبشع,كانوا يسموني اسم أبشع,They called me the most heinous name,disgust,moderate
+"00:02:39,000","00:02:40,000",أمورة,أمورة,Illness,disgust,moderate
+"00:02:40,000","00:02:42,000",كانوا يسموني أمورة,كانوا يسموني أمورة,They used to call me,neutral,neutral
+"00:02:42,000","00:02:43,000",أوه,أوه,Oh,neutral,neutral
+"00:02:46,000","00:02:48,000",في أمر في أمر في أمورة,في أمر في أمر في أمورة,In a matter in Amora,neutral,neutral
+"00:02:48,000","00:02:49,000",آه في أمر بس أمورة,آه في أمر بس أمورة,"Oh, but it is an issue",neutral,neutral
+"00:02:58,000","00:02:59,000",مع أنه بعيد عني شوي بس أوكي,مع أنه بعيد عني شوي بس أوكي,"Although it is far from me, but OK",neutral,neutral
+"00:03:06,000","00:03:06,000",بس يعني,بس يعني,But it means,neutral,neutral
+"00:03:07,000","00:03:09,000",بس حسن بدأت أفك شوي بالكلام,بس حسن بدأت أفك شوي بالكلام,But Hassan started to spoil Shui with words,anger,mild
+"00:03:09,000","00:03:10,000",هنتعود هنتعود,هنتعود هنتعود,We will get used to it we'll get used to it.,anger,moderate
+"00:03:10,000","00:03:11,000",يلا هلأ منشوف,يلا هلأ منشوف,Come on,neutral,neutral
+"00:03:25,000","00:03:26,000",آه,آه,Oh,neutral,neutral
+"00:03:27,000","00:03:28,000",لا لا عندي حسية من مشروم,لا لا عندي حسية من مشروم,"No, I do not have a sense of mushroom",neutral,neutral
+"00:03:29,000","00:03:30,000",آه,آه,Oh,neutral,neutral
+"00:03:30,000","00:03:31,000",وأنا ما بأهبهوش كتير بايضا,وأنا ما بأهبهوش كتير بايضا,I am not very much,neutral,neutral
+"00:03:34,000","00:03:35,000",توميتو سوب,توميتو سوب,Tomito Subb,neutral,neutral
+"00:03:35,000","00:03:36,000",لطيف,لطيف,Four,neutral,neutral
+"00:03:37,000","00:03:38,000",بدل,بدل,Substitute,neutral,neutral
+"00:03:41,000","00:03:41,000",أناني,أناني,selfish,anger,mild
+"00:03:41,000","00:03:42,000",سوري,سوري,Syrian,neutral,neutral
+"00:03:42,000","00:03:43,000",لا مش أناني أنا نسيت,لا مش أناني أنا نسيت,"No, I did not forget",neutral,neutral
+"00:03:43,000","00:03:43,000",يعني عادي,يعني عادي,"I mean, normal",neutral,neutral
+"00:03:44,000","00:03:45,000",مفيش داعي,مفيش داعي,There is no need,neutral,neutral
+"00:03:48,000","00:03:50,000",فحسيت حالي عملت مشكلة كبيرة,فحسيت حالي عملت مشكلة كبيرة,I felt my current problem,neutral,neutral
+"00:03:50,000","00:03:50,000",لا لا لا أبدا,لا لا لا أبدا,"No, no, never",neutral,neutral
+"00:03:50,000","00:03:51,000",مفيش مشكلة,مفيش مشكلة,There is no problem,neutral,neutral
+"00:03:57,000","00:03:57,000",عارف أن أنتو,عارف أن أنتو,I know that you are,neutral,neutral
+"00:04:04,000","00:04:04,000",يعني نعم,يعني نعم,"I mean, yes",neutral,neutral
+"00:04:07,000","00:04:08,000",بصريحين,بصريحين,Two,neutral,neutral
+"00:04:12,000","00:04:14,000",أنا حاسك إنت اللي مش direct,أنا حاسك إنت اللي مش direct,I am sure that you are not direct,anger,mild
+"00:04:14,000","00:04:15,000",تحب تلف و تدوري,تحب تلف و تدوري,You love damage and rotate,anger,moderate
+"00:04:22,000","00:04:23,000",طيب دي أسألك سؤال,طيب دي أسألك سؤال,"Ok, I ask you a question",neutral,neutral
+"00:04:23,000","00:04:24,000",إنتي فتاة..,إنتي فتاة..,You are a girl ..,neutral,neutral
+"00:04:25,000","00:04:27,000",أوكي دي أسألك سؤال,أوكي دي أسألك سؤال,OKD I ask you a question,neutral,neutral
+"00:04:54,000","00:04:55,000",مثلاً,مثلاً,For example,neutral,neutral
+"00:04:56,000","00:04:58,000",ما أحب العيون مش ملونين,ما أحب العيون مش ملونين,"I don't like the eyes, not colored",anger,mild
+"00:04:59,000","00:04:59,000",بتلعب جيم,بتلعب جيم,Jim is playing,neutral,neutral
+"00:05:04,000","00:05:05,000",مش perfect يعني عادي ممكن,مش perfect يعني عادي ممكن,Not perfect means normal possible,neutral,neutral
+"00:05:11,000","00:05:11,000",قليل قوي,قليل قوي,Little,neutral,neutral
+"00:05:14,000","00:05:15,000",بص مش دايماً,بص مش دايماً,just not always,neutral,neutral
+"00:05:20,000","00:05:20,000",آه,آه,Oh,neutral,neutral
+"00:05:21,000","00:05:22,000",لا لا أنا بس بسألت,لا لا أنا بس بسألت,"No, I just asked",neutral,neutral
+"00:05:24,000","00:05:26,000",بس أنت يعني جريئ جداً,بس أنت يعني جريئ جداً,But you mean very bold,surprise,mild
+"00:05:26,000","00:05:28,000",فيه ولد يسأل بنت سؤال زي ده,فيه ولد يسأل بنت سؤال زي ده,There is a boy asks a girl a question like this,anger,mild
+"00:05:33,000","00:05:36,000",مش خايف إن أنا مثلاً أحكم عليك إن أنت,مش خايف إن أنا مثلاً أحكم عليك إن أنت,"I am not afraid that I am, for example, judge you if you are",neutral,neutral
+"00:05:36,000","00:05:39,000",rude أو بجح أو وكح,rude أو بجح أو وكح,"Rude, Juven or C and Coast",anger,mild
+"00:05:43,000","00:05:44,000",هلأ أسألك سؤال,هلأ أسألك سؤال,I ask you a question,neutral,neutral
+"00:05:47,000","00:05:48,000",إنت ما كنتش بتمزح دلوقتي,إنت ما كنتش بتمزح دلوقتي,You are not kidding now,anger,mild
+"00:05:49,000","00:05:51,000",خلاص نقفل الموضوع ده لو سمحت,خلاص نقفل الموضوع ده لو سمحت,We close this subject if you may,anger,mild
+"00:05:51,000","00:05:52,000",هاي مشكلة كبيرة صراحة,هاي مشكلة كبيرة صراحة,"Hi, a big problem, frankly",anger,moderate
+"00:05:55,000","00:05:57,000",إنه حد يعلق على شكل حد,إنه حد يعلق على شكل حد,It is an end to an end,neutral,neutral
+"00:05:57,000","00:05:58,000",أوف,أوف,Off,neutral,neutral
+"00:06:00,000","00:06:01,000",أوه بالزبط,أوه بالزبط,"Oh, with the dumbbell",neutral,neutral
+"00:06:01,000","00:06:02,000",بس إنتي فهمتيني غلط,بس إنتي فهمتيني غلط,But you understood me wrong,neutral,neutral
+"00:06:02,000","00:06:04,000",لازم تعطيني مجال إني أشرح,لازم تعطيني مجال إني أشرح,You have to give me a field that I explain,neutral,neutral
+"00:06:07,000","00:06:08,000",من غير seeing each other,من غير seeing each other,Without seeing each other,neutral,neutral
+"00:06:11,000","00:06:14,000",يا سارة أنا آسف بس يعني ممكن عشان البلاين ديت مش بتعود,يا سارة أنا آسف بس يعني ممكن عشان البلاين ديت مش بتعود,Sarah I'm sorry but I mean it could cause of the blind date I couldn't used to,neutral,neutral
+"00:06:17,000","00:06:19,000",دي green flag أعتذر,دي green flag أعتذر,De Green Flag I apologize,neutral,neutral
+"00:06:19,000","00:06:20,000",أيوه,أيوه,yeah,neutral,neutral
+"00:06:24,000","00:06:25,000",خلاص ونطلع,خلاص ونطلع,Salvation and we look,neutral,neutral
+"00:06:27,000","00:06:28,000",آه,آه,Oh,surprise,mild
+"00:06:34,000","00:06:35,000",يعني هنشوف الموضوع ده,يعني هنشوف الموضوع ده,Means we will see this topic,neutral,neutral
+"00:06:37,000","00:06:39,000",طيب بقول لك إيه يا سارة,طيب بقول لك إيه يا سارة,"Ok, by telling you, Sarah",neutral,neutral
+"00:06:41,000","00:06:42,000",بصراحة نص نص,بصراحة نص نص,Frankly text text,neutral,neutral
+"00:06:42,000","00:06:43,000",فيه حاجات اتفقنا فيها,فيه حاجات اتفقنا فيها,there are things we agreed on,neutral,neutral
+"00:06:43,000","00:06:45,000",وفيه حاجات اختلفنا فيها,وفيه حاجات اختلفنا فيها,And there are things we disagreed on,neutral,neutral
+"00:06:45,000","00:06:46,000",بس دي أول segment يعني,بس دي أول segment يعني,But this is the first segment,neutral,neutral
+"00:06:50,000","00:06:51,000",ماشي أما نشوف,ماشي أما نشوف,"Walk, we see",neutral,neutral
+"00:07:01,000","00:07:03,000",أوكي أنا صراحة حاس حاليا شوي,أوكي أنا صراحة حاس حاليا شوي,"OK, I am frankly",neutral,neutral
+"00:07:03,000","00:07:05,000",عم بكون زنخ شوي,عم بكون زنخ شوي,Uncle be a grill,neutral,neutral
+"00:07:07,000","00:07:08,000",زنخ يعني بايخ,زنخ يعني بايخ,Zanhi means tick,neutral,neutral
+"00:07:09,000","00:07:10,000",أه,أه,Yes,neutral,neutral
+"00:07:10,000","00:07:10,000",معرفوش,معرفوش,Known,neutral,neutral
+"00:07:10,000","00:07:12,000",حسن إني سمعتها من مصري,حسن إني سمعتها من مصري,Hassan I heard it from an Egyptian,neutral,neutral
+"00:07:15,000","00:07:16,000",من أ معرفش,من أ معرفش,From a,neutral,neutral
+"00:07:16,000","00:07:17,000",هو هيك يحكو له زنخ,هو هيك يحكو له زنخ,He is a heck that tells him a tone,neutral,neutral
+"00:07:17,000","00:07:19,000",إنه عم بكون تجيل دم شوي,إنه عم بكون تجيل دم شوي,It is uncle be a grill,neutral,neutral
+"00:07:20,000","00:07:22,000",بتعلم تتكلم على المال,بتعلم تتكلم على المال,You learn to talk about the money,neutral,neutral
+"00:07:22,000","00:07:23,000",آه,آه,Oh,surprise,mild
+"00:07:23,000","00:07:23,000",والله مهم,والله مهم,God is important,neutral,neutral
+"00:07:23,000","00:07:25,000",تخش في المهمة على طول,تخش في المهمة على طول,Fear in the task along,fear,mild
+"00:07:25,000","00:07:26,000",سمعي مهم المصاري صراحة,سمعي مهم المصاري صراحة,Important Al -Masari explicitly,neutral,neutral
+"00:07:29,000","00:07:32,000",حس إنه لو الإنسان,حس إنه لو الإنسان,A sense that if a person,neutral,neutral
+"00:07:32,000","00:07:34,000",مكفيك مش هتبص للماديات,مكفيك مش هتبص للماديات,You will not be to the material,neutral,neutral
+"00:07:37,000","00:07:38,000",بس إنت مثلاً شايف,بس إنت مثلاً شايف,"But you are, for example, you see",neutral,neutral
+"00:07:38,000","00:07:40,000",لو إحنا على موعد,لو إحنا على موعد,If we are on a date,neutral,neutral
+"00:07:42,000","00:07:44,000",يعني أنا بالنسبة إلي أكيد الشاب,يعني أنا بالنسبة إلي أكيد الشاب,"I mean, for me, I am sure the young man",neutral,neutral
+"00:07:44,000","00:07:45,000",صراحة,صراحة,Frankly,neutral,neutral
+"00:07:45,000","00:07:46,000",أنا بشوف كده برضه,أنا بشوف كده برضه,I see this with his consent,neutral,neutral
+"00:07:48,000","00:07:49,000",شخص مسؤول,شخص مسؤول,Official,neutral,neutral
+"00:07:49,000","00:07:50,000",بس كده كده هعرض,بس كده كده هعرض,But that is like that,neutral,neutral
+"00:08:02,000","00:08:03,000",هلأ بالزواج,هلأ بالزواج,I am married,neutral,neutral
+"00:08:05,000","00:08:06,000",نص بالنص,نص بالنص,Text,neutral,neutral
+"00:08:06,000","00:08:07,000",نص بالنص,نص بالنص,Text,neutral,neutral
+"00:08:10,000","00:08:10,000",برضه,برضه,His consent,neutral,neutral
+"00:08:10,000","00:08:11,000",أوه والله,أوه والله,Oh God,surprise,mild
+"00:08:13,000","00:08:14,000",أيوة حسونا,أيوة حسونا,Ayou Hasuna,neutral,neutral
+"00:08:16,000","00:08:16,000",مش حسونا بس,مش حسونا بس,not Hassuna but,neutral,neutral
+"00:08:16,000","00:08:17,000",أوف,أوف,Off,neutral,neutral
+"00:08:18,000","00:08:18,000",أي,أي,any,neutral,neutral
+"00:08:34,000","00:08:35,000",ما بينهم هما الاتنين,ما بينهم هما الاتنين,What is between them are the two,neutral,neutral
+"00:08:38,000","00:08:40,000",إحنا بعد الزواج بنصير,إحنا بعد الزواج بنصير,We are after marriage,neutral,neutral
+"00:08:40,000","00:08:41,000",نتقسم إنت عليك الأكل,نتقسم إنت عليك الأكل,We divide you to eat,neutral,neutral
+"00:08:41,000","00:08:43,000",أنا علي البيت,أنا علي البيت,I am at home,neutral,neutral
+"00:08:43,000","00:08:45,000",والأولاد ووا ووا ووا,والأولاد ووا ووا ووا,Wallolad said,neutral,neutral
+"00:08:46,000","00:08:47,000",بحاسب كل شي,بحاسب كل شي,On everything,neutral,neutral
+"00:08:47,000","00:08:48,000",أيوة أنا مش عايز أعرف عن الناس,أيوة أنا مش عايز أعرف عن الناس,"Oh, I do not want to know about people",anger,mild
+"00:08:49,000","00:08:50,000",بتعرف عليك أنت,بتعرف عليك أنت,You know you,neutral,neutral
+"00:08:50,000","00:08:51,000",أنا صراحة,أنا صراحة,I am frankly,neutral,neutral
+"00:08:54,000","00:08:55,000",بستمتع,بستمتع,Enjoy,neutral,neutral
+"00:08:57,000","00:08:59,000",يعني بحب هذا الشعور قوي,يعني بحب هذا الشعور قوي,"I mean, I love this feeling strong",happiness,intense
+"00:09:01,000","00:09:01,000",آه والله,آه والله,Oh God,surprise,moderate
+"00:09:01,000","00:09:02,000",مش حجزب عليك,مش حجزب عليك,Do not reserve you,anger,mild
+"00:09:03,000","00:09:04,000",لا والله كثير هيك,لا والله كثير هيك,"No, by God, many heck",anger,moderate
+"00:09:08,000","00:09:09,000",طب لو أنا خارجين مثلاً,طب لو أنا خارجين مثلاً,"Medicine if I am out, for example",neutral,neutral
+"00:09:09,000","00:09:11,000",وصحابي البنات جم قعدوا معينا,وصحابي البنات جم قعدوا معينا,"And my daughters of the girls, they sat in a certain one",neutral,neutral
+"00:09:11,000","00:09:12,000",هتدفع لهم برضه,هتدفع لهم برضه,You will pay them with his consent,neutral,neutral
+"00:09:12,000","00:09:13,000",ولا هتقولهم لا حاسبوا,ولا هتقولهم لا حاسبوا,"And you will not tell them, they are not held accountable",anger,mild
+"00:09:13,000","00:09:14,000",لا,لا,no,neutral,neutral
+"00:09:14,000","00:09:15,000",ما أتوقعش,ما أتوقعش,I don't expect,sadness,mild
+"00:09:16,000","00:09:17,000",أكيد,أكيد,Of course,neutral,neutral
+"00:09:18,000","00:09:19,000",بس صحابي نو,بس صحابي نو,Very new companion,neutral,neutral
+"00:09:19,000","00:09:19,000",بس أنا,بس أنا,But I am,neutral,neutral
+"00:09:19,000","00:09:20,000",طب لو عيد ميلادي مثلاً,طب لو عيد ميلادي مثلاً,"Medicine, if my birthday, for example",neutral,neutral
+"00:09:35,000","00:09:36,000",هتحوش لها آه,هتحوش لها آه,You will not be her ah,anger,mild
+"00:09:45,000","00:09:47,000",لا عايزي هتتعود,لا عايزي هتتعود,I don't want to get used to,neutral,neutral
+"00:09:47,000","00:09:49,000",اللقنة سهلة بس لما تاخد عليها,اللقنة سهلة بس لما تاخد عليها,"Luqnah is easy, but when you take it",neutral,neutral
+"00:09:49,000","00:09:50,000",كده كده يعني,كده كده يعني,so so means,neutral,neutral
+"00:09:54,000","00:09:54,000",كده كده,كده كده,That's like that,neutral,neutral
+"00:09:54,000","00:09:55,000",كده كده,كده كده,That's like that,neutral,neutral
+"00:09:58,000","00:09:59,000",سرعة,سرعة,speed,neutral,neutral
+"00:10:02,000","00:10:03,000",فمعطيك ريت قسطوري,فمعطيك ريت قسطوري,I give you a gastourian,neutral,neutral
+"00:10:03,000","00:10:05,000",عشان أنت فيكي وأنا كمان,عشان أنت فيكي وأنا كمان,Because you are in you and I also,neutral,neutral
+"00:10:05,000","00:10:06,000",هتتفاجئ,هتتفاجئ,You will be surprised,surprise,moderate
+"00:10:09,000","00:10:11,000",مع أنها كانت روف ستورت,مع أنها كانت روف ستورت,Although it was Rove Stort,neutral,neutral
+"00:10:11,000","00:10:12,000",بس دلوقتي لا خلاص,بس دلوقتي لا خلاص,But now you are not salvation,sadness,mild
+"00:10:15,000","00:10:16,000",يا رب نفضل كده لآخر الحلقة,يا رب نفضل كده لآخر الحلقة,"O Lord, we prefer that to the last episode",sadness,mild
+"00:10:19,000","00:10:20,000",وأنا كمان برضه,وأنا كمان برضه,I am also satisfied,neutral,neutral
+"00:10:31,000","00:10:32,000",ستيك ترياكي,ستيك ترياكي,Steak Treacy,neutral,neutral
+"00:10:36,000","00:10:37,000",لا تشيك,لا تشيك,No Czech,neutral,neutral
+"00:10:38,000","00:10:39,000",أحب الستيك جداً,أحب الستيك جداً,I love the steak very much,happiness,moderate
+"00:10:39,000","00:10:40,000",آه,آه,Oh,neutral,neutral
+"00:10:40,000","00:10:41,000",جداً,جداً,very,neutral,neutral
+"00:10:42,000","00:10:43,000",ماشي يلا وأنا كمان هدو,ماشي يلا وأنا كمان هدو,Walk at night and I am also guided,neutral,neutral
+"00:10:48,000","00:10:51,000",ولا بتفضل أن أنت مثلاً تخرج في حتة هادية بقى,ولا بتفضل أن أنت مثلاً تخرج في حتة هادية بقى,"I do not prefer that you, for example, come out in Hadia",anger,mild
+"00:10:53,000","00:10:54,000",بجد؟,بجد؟,seriously?,surprise,mild
+"00:10:58,000","00:10:59,000",أيوة ححاول هحاول هنشوف,أيوة ححاول هحاول هنشوف,"Oh, I will try to try to see",neutral,neutral
+"00:11:00,000","00:11:01,000",معرفش هنشوف,معرفش هنشوف,I don't know we will see,neutral,neutral
+"00:11:01,000","00:11:03,000",طيب أوكي هجوبك على السؤال,طيب أوكي هجوبك على السؤال,"Ok, OK, I will come to the question",neutral,neutral
+"00:11:03,000","00:11:04,000",إذا كنت في الأردن مثلاً,إذا كنت في الأردن مثلاً,"If you are in Jordan, for example",neutral,neutral
+"00:11:04,000","00:11:07,000",يعني بضل رايق وهادي,يعني بضل رايق وهادي,"I mean, with a stray and Hadi",neutral,neutral
+"00:11:07,000","00:11:08,000",إذا طلعت برا بسافر برا,إذا طلعت برا بسافر برا,"If you go by land, travel by land",neutral,neutral
+"00:11:11,000","00:11:14,000",أنا لازم أحكي لك شغلة عني سارة,أنا لازم أحكي لك شغلة عني سارة,I have to tell you Sarah,neutral,neutral
+"00:11:14,000","00:11:15,000",أنا بقدر أصحابي كتير,أنا بقدر أصحابي كتير,I am as much as my friends,neutral,neutral
+"00:11:15,000","00:11:18,000",طيب لما يبقى فيه بارتنير وأصحابك,طيب لما يبقى فيه بارتنير وأصحابك,,neutral,neutral
+"00:11:19,000","00:11:21,000",لازم الاثنين يتوافقوا مع بعض,لازم الاثنين يتوافقوا مع بعض,The two must agree with each other,neutral,neutral
+"00:11:22,000","00:11:24,000",إذا ما توافقوش مشكلة,إذا ما توافقوش مشكلة,If you agree a problem,neutral,neutral
+"00:11:25,000","00:11:26,000",لأنه أنا أغلب وقتي,لأنه أنا أغلب وقتي,Because I am most of my time,neutral,neutral
+"00:11:26,000","00:11:27,000",يعني مثلاً إذا بشتغل,يعني مثلاً إذا بشتغل,"I mean, for example, if I work",neutral,neutral
+"00:11:30,000","00:11:30,000",تقريباً,تقريباً,almost,neutral,neutral
+"00:11:32,000","00:11:34,000",حلقاً إحنا ممكن صراحة نعمل,حلقاً إحنا ممكن صراحة نعمل,"A throat, we can explicitly work",neutral,neutral
+"00:11:34,000","00:11:35,000",باربيكو نايت,باربيكو نايت,Barbico Knight,neutral,neutral
+"00:11:43,000","00:11:44,000",يعني إحنا عم نتج المكان حلو,يعني إحنا عم نتج المكان حلو,"I mean, we do not produce the place sweet",sadness,mild
+"00:11:52,000","00:11:53,000",أيوة غيري؟,أيوة غيري؟,How are you?,neutral,neutral
+"00:11:53,000","00:11:53,000",آه,آه,Oh,neutral,neutral
+"00:11:58,000","00:11:58,000",ممكن يكون فيه,ممكن يكون فيه,could be in it,neutral,neutral
+"00:12:01,000","00:12:01,000",واو,واو,wow,surprise,mild
+"00:12:26,000","00:12:27,000",أه,أه,Yes,neutral,neutral
+"00:12:36,000","00:12:36,000",آه,آه,Oh,neutral,neutral
+"00:12:37,000","00:12:38,000",لا,لا,no,neutral,neutral
+"00:12:39,000","00:12:39,000",طيب سارة,طيب سارة,Ok Sarah,neutral,neutral
+"00:12:43,000","00:12:44,000",هي سارة هي سارة,هي سارة هي سارة,"She is Sarah, she is Sarah",neutral,neutral
+"00:12:44,000","00:12:45,000",خلص سارة,خلص سارة,Sarah concluded,neutral,neutral
+"00:12:46,000","00:12:47,000",ثانية واحدة,ثانية واحدة,One second,neutral,neutral
+"00:12:48,000","00:12:49,000",أوف,أوف,Off,neutral,neutral
+"00:12:49,000","00:12:50,000",حبيت,حبيت,I loved,happiness,moderate
+"00:12:51,000","00:12:52,000",أنا مبسوط بالتطور اللي جاعد بيصير في عملي,أنا مبسوط بالتطور اللي جاعد بيصير في عملي,I am happy with the progress that is happening in my job,happiness,moderate
+"00:12:54,000","00:12:54,000",وـ,وـ,And,neutral,neutral
+"00:12:55,000","00:12:56,000",طيب سارة,طيب سارة,Ok Sarah,neutral,neutral
+"00:12:57,000","00:12:57,000",long distance,long distance,long distance,neutral,neutral
+"00:12:57,000","00:12:58,000",بما أنه أنا يعني,بما أنه أنا يعني,Since I mean,neutral,neutral
+"00:12:58,000","00:12:59,000",ساكن بالأردن,ساكن بالأردن,In Jordan,neutral,neutral
+"00:12:59,000","00:13:00,000",تساكن بمصر,تساكن بمصر,She lives in Egypt,neutral,neutral
+"00:13:01,000","00:13:02,000",أنا بالنسبة إلي,أنا بالنسبة إلي,I am for me,neutral,neutral
+"00:13:05,000","00:13:06,000",أنا بشتاق قوي,أنا بشتاق قوي,I miss you strong,sadness,intense
+"00:13:06,000","00:13:07,000",فيه حاجات كتير قوي,فيه حاجات كتير قوي,there are too many powerful things,neutral,neutral
+"00:13:08,000","00:13:09,000",وأجازات بقى وكده,وأجازات بقى وكده,And vacations like that,neutral,neutral
+"00:13:09,000","00:13:10,000",Not enough,Not enough,Not enough,sadness,moderate
+"00:13:10,000","00:13:12,000",يعني نكون مع بعض أكتر,يعني نكون مع بعض أكتر,"I mean, we are with some more",neutral,neutral
+"00:13:13,000","00:13:14,000",كزيارة,كزيارة,As a visit,neutral,neutral
+"00:13:14,000","00:13:15,000",لو,لو,if,neutral,neutral
+"00:13:16,000","00:13:17,000",آه؟,آه؟,Oh?,surprise,mild
+"00:13:17,000","00:13:18,000",كزيارة,كزيارة,As a visit,neutral,neutral
+"00:13:18,000","00:13:19,000",بس ما أقدرش أعيش بره مصر,بس ما أقدرش أعيش بره مصر,But I can't live in Egypt,sadness,moderate
+"00:13:19,000","00:13:19,000",By the way,By the way,By the way,neutral,neutral
+"00:13:21,000","00:13:21,000",أكيد,أكيد,Of course,neutral,neutral
+"00:13:21,000","00:13:22,000",بس تأذرها,بس تأذرها,Very stagnation,anger,moderate
+"00:13:22,000","00:13:23,000",لكن أعيش بره مصر,لكن أعيش بره مصر,But I live in Egypt,neutral,neutral
+"00:13:23,000","00:13:24,000",صعب,صعب,difficult,neutral,neutral
+"00:13:24,000","00:13:25,000",بس شوفي الموضوع هذا,بس شوفي الموضوع هذا,But see this topic,neutral,neutral
+"00:13:25,000","00:13:26,000",يعني بسيط,يعني بسيط,"I mean, simple",neutral,neutral
+"00:13:27,000","00:13:28,000",ممكن,ممكن,maybe,neutral,neutral
+"00:13:29,000","00:13:29,000",كده كده,كده كده,That's like that,neutral,neutral
+"00:13:29,000","00:13:30,000",كده كده,كده كده,That's like that,neutral,neutral
+"00:13:31,000","00:13:31,000",كده كده,كده كده,That's like that,neutral,neutral
+"00:13:31,000","00:13:32,000",أيوة,أيوة,yeah,neutral,neutral
+"00:13:36,000","00:13:36,000",ريتس,ريتس,Ritz,neutral,neutral
+"00:13:37,000","00:13:38,000",أطيفين,أطيفين,Imjayer,neutral,neutral
+"00:13:38,000","00:13:39,000",على فكرة أنا,على فكرة أنا,By the way I am,neutral,neutral
+"00:13:40,000","00:13:41,000",ما أتوقع أكثر مني صراحة,ما أتوقع أكثر مني صراحة,I do not expect more than me explicitly,sadness,mild
+"00:13:42,000","00:13:43,000",آه,آه,Oh,neutral,neutral
+"00:13:47,000","00:13:48,000",فاليوم,فاليوم,Today,neutral,neutral
+"00:13:48,000","00:13:49,000",أعطيت زيادة,أعطيت زيادة,I was given an increase,happiness,moderate
+"00:13:49,000","00:13:50,000",وأنا كمان,وأنا كمان,Me too,neutral,neutral
+"00:13:51,000","00:13:53,000",الوردة موجودة على الطاولة يعني,الوردة موجودة على الطاولة يعني,"The rose is on the table, meaning",neutral,neutral
+"00:13:54,000","00:13:57,000",أصلا زيادة أعطيتها على الترابيزة فقلت يعني,أصلا زيادة أعطيتها على الترابيزة فقلت يعني,"Originally, I gave it to the table, so I said, I mean",neutral,neutral
+"00:13:57,000","00:13:58,000",هاي منك فمش حشيلها,هاي منك فمش حشيلها,"Hi from you, not to be stuffed",anger,mild
+"00:14:00,000","00:14:01,000",خطير,خطير,dangerous,fear,mild
+"00:14:01,000","00:14:01,000",حضرية,حضرية,Urbanization,neutral,neutral
+"00:14:01,000","00:14:02,000",حضرنا آخر الحلقة,حضرنا آخر الحلقة,We attended the last episode,neutral,neutral
+"00:14:06,000","00:14:07,000",طيب سارة,طيب سارة,Ok Sarah,neutral,neutral
+"00:14:07,000","00:14:09,000",بتتوقع شكلي,بتتوقع شكلي,Form,neutral,neutral
+"00:14:12,000","00:14:13,000",بس حس شعرك بني,بس حس شعرك بني,But your hair is brown,neutral,neutral
+"00:14:13,000","00:14:14,000",آه,آه,Oh,neutral,neutral
+"00:14:14,000","00:14:14,000",جريب,جريب,Getbon,neutral,neutral
+"00:14:20,000","00:14:22,000",عيونك بنية,عيونك بنية,Your eyes are brown,neutral,neutral
+"00:14:22,000","00:14:22,000",مش كله صح,مش كله صح,Not all true,anger,mild
+"00:14:22,000","00:14:23,000",نص نص,نص نص,Text,neutral,neutral
+"00:14:24,000","00:14:24,000",نص نص,نص نص,Text,neutral,neutral
+"00:14:25,000","00:14:26,000",جريب,جريب,Getbon,neutral,neutral
+"00:14:26,000","00:14:27,000",جريب,جريب,Getbon,neutral,neutral
+"00:14:32,000","00:14:33,000",كده كده بقى,كده كده بقى,This is how it remained,neutral,neutral
+"00:14:33,000","00:14:33,000",كده كده,كده كده,That's like that,neutral,neutral
+"00:14:33,000","00:14:34,000",بقولك إيه سارة,بقولك إيه سارة,"Say you, Sarah",neutral,neutral
+"00:14:41,000","00:14:42,000",هاي,هاي,Hi,neutral,neutral
+"00:14:46,000","00:14:47,000",في الأخبار,في الأخبار,In the news,neutral,neutral
+"00:14:47,000","00:14:48,000",مش كله مع بعض كتير,مش كله مع بعض كتير,Not all of it ,neutral,neutral
+"00:14:48,000","00:14:50,000",يعني هو على الضو شوي,يعني هو على الضو شوي,"I mean, it is on the shore",neutral,neutral
+"00:14:50,000","00:14:51,000",أيوة,أيوة,yeah,neutral,neutral
+"00:14:51,000","00:14:52,000",بس هو أسود مع بني,بس هو أسود مع بني,But it is black with brown,neutral,neutral
+"00:14:52,000","00:14:54,000",أعطتك ياس في الأخبار,أعطتك ياس في الأخبار,Yas gave you the news,neutral,neutral
+"00:14:54,000","00:14:54,000",وأنا كمان,وأنا كمان,Me too,neutral,neutral
+"00:14:54,000","00:14:56,000",بس إحنا شوي كانت بالبداية صعبة,بس إحنا شوي كانت بالبداية صعبة,just we are a little was hard at the beginning,anger,mild
+"00:14:56,000","00:14:57,000",بس عشان,بس عشان,just because,neutral,neutral
+"00:15:03,000","00:15:04,000",فكينا,فكينا,Disagree,anger,mild
+"00:15:05,000","00:15:05,000",فكينا,فكينا,Disagree,anger,mild
+"00:15:05,000","00:15:05,000",فانكيو,فانكيو,Vancio,neutral,neutral
+"00:15:06,000","00:15:07,000",فكينا وإنت كمان,فكينا وإنت كمان,We are also violin,neutral,neutral
+"00:15:16,000","00:15:17,000",محمد,محمد,Mohammed,neutral,neutral
+"00:15:17,000","00:15:19,000",بس بيحكولي صباغ يعني,بس بيحكولي صباغ يعني,"Just tell me Sabbagh, I mean",neutral,neutral
+"00:15:20,000","00:15:21,000",آه,آه,Oh,neutral,neutral
+"00:15:21,000","00:15:22,000",بتدى صعب,بتدى صعب,Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.,anger,moderate
+"00:15:23,000","00:15:25,000",بعدين مصري وأردني,بعدين مصري وأردني,Two Egyptian dimensions and Jordan,neutral,neutral
+"00:15:26,000","00:15:27,000",آه,آه,Oh,neutral,neutral
+"00:15:27,000","00:15:28,000",هسه هسه بنشوف,هسه هسه بنشوف,"Hessa, we will see you",neutral,neutral
+"00:15:30,000","00:15:32,000",هاي الكلمة يعني تعتبر,هاي الكلمة يعني تعتبر,"Hi, the word means considered",neutral,neutral
+"00:15:32,000","00:15:33,000",هاي بتحكي,هاي بتحكي,Vanguard,neutral,neutral
+"00:15:33,000","00:15:34,000",كده كده,كده كده,That's like that,neutral,neutral
+"00:15:37,000","00:15:38,000",كنا كثير,كنا كثير,We were many,neutral,neutral
+"00:15:48,000","00:15:49,000",بنتشوف ما قتلتيني إيه,بنتشوف ما قتلتيني إيه,Do not kill me eh,fear,moderate
+"00:15:49,000","00:15:50,000",يلا بيني,يلا بيني,Yalla Benni,neutral,neutral
+"00:15:50,000","00:15:51,000",الدريم جاي,الدريم جاي,Elderm,neutral,neutral
+"00:15:51,000","00:15:52,000",قتلتيني ستة,قتلتيني ستة,You killed me six,anger,moderate
+"00:15:52,000","00:15:53,000",أنا ما أعطيكي خمسة,أنا ما أعطيكي خمسة,I don't give you five,anger,mild
+"00:16:01,000","00:16:02,000",قلب وفلور,قلب وفلور,The Heart of Waver,neutral,neutral
+"00:16:02,000","00:16:04,000",أنا قتلتك عشرة وفلور,أنا قتلتك عشرة وفلور,I killed you ten and Flore,anger,moderate
+"00:16:04,000","00:16:05,000",أوكي نايس,أوكي نايس,Occi Nice,neutral,neutral
+"00:16:05,000","00:16:06,000",فرنو,فرنو,Frano,neutral,neutral
+"00:16:08,000","00:16:08,000",آه,آه,Oh,neutral,neutral
+"00:16:10,000","00:16:10,000",آه,آه,Oh,neutral,neutral
+"00:16:19,000","00:16:20,000",اثنين,اثنين,two,neutral,neutral
+"00:16:20,000","00:16:20,000",أوكي,أوكي,okay,neutral,neutral
+"00:16:20,000","00:16:22,000",ما تنسوش تعملوا لايك للفيديو ده,ما تنسوش تعملوا لايك للفيديو ده,You don't forget to do this video,neutral,neutral
+"00:16:22,000","00:16:23,000",وفولوه بإنستيركل على فيسبوك,وفولوه بإنستيركل على فيسبوك,And Voloh in Instalkel on Facebook,neutral,neutral
+"00:16:23,000","00:16:24,000",وإنستجرام,وإنستجرام,Ventjaram,neutral,neutral
+"00:16:24,000","00:16:25,000",وتيك توك وتويتر,وتيك توك وتويتر,Tik Talk and Twitter,neutral,neutral
+"00:16:25,000","00:16:26,000",ومسبسكرايب على يوتيوب,ومسبسكرايب على يوتيوب,And Mubasreb on YouTube,neutral,neutral
+"00:16:28,000","00:16:29,000",اعملوا شير للفيديو ده,اعملوا شير للفيديو ده,make a share for this video,neutral,neutral
+"00:16:29,000","00:16:31,000",والتاج لثلاثة من صحابكم في الكومنتز,والتاج لثلاثة من صحابكم في الكومنتز,And the crown of three of your companions in the Community,neutral,neutral
+"00:16:32,000","00:16:33,000",همم,همم,Hmmm,neutral,neutral
+"00:16:33,000","00:16:34,000",بتيجي على الأردن,بتيجي على الأردن,Betji on Jordan,neutral,neutral
+"00:16:44,000","00:16:44,000",حلو,حلو,sweet,neutral,neutral
+"00:16:55,000","00:16:57,000",ترجمة نانسي قنقر,ترجمة نانسي قنقر,Translated,neutral,neutral

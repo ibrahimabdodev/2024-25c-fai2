@@ -1,0 +1,10 @@
+tasks/task_6/saved_model/final_model/tf_model.h5
+*.safetensors
+*.crdownload
+tasks/task_6/fine_tuned/arabic_en/vocab.json
+tasks/task_6/fine_tuned/arabic_en/tf_model.h5
+tasks/task_5/Models/Transformer/models/arabic_emotion_model_1/sentencepiece.bpe (1).model
+tasks/task_5/Models/Transformer/models/arabic_emotion_model/tokenizer.json
+tasks/task_5/Models/Transformer/models/arabic_emotion_model/tokenizer_config.json
+tasks/task_5/Models/Transformer/models/arabic_emotion_model/sentencepiece.bpe.model
+tasks/task_5/Models/Transformer/models/arabic_emotion_model/special_tokens_map.json
